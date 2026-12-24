@@ -1,1 +1,0 @@
-# prog_hafta9_odev
